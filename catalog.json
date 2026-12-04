@@ -1101,6 +1101,12 @@
   "url": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/"
  },
  {
+  "bundle": "rsi-artifact-gaps-2026-12-04",
+  "seal": null,
+  "files": 70,
+  "url": "https://clawx.click/evidence/rsi-artifact-gaps-2026-12-04/"
+ },
+ {
   "bundle": "rsi-ascent-fifth-rung-2026-11-30",
   "seal": {
    "label": "OMEGA-000001313",
@@ -1206,6 +1212,12 @@
   },
   "files": 5,
   "url": "https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/"
+ },
+ {
+  "bundle": "rsi-evidence-failures-2026-12-04",
+  "seal": null,
+  "files": 53,
+  "url": "https://clawx.click/evidence/rsi-evidence-failures-2026-12-04/"
  },
  {
   "bundle": "rsi-evidence-hub-2026-12-04",

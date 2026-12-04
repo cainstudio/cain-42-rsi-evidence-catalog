@@ -2,11 +2,11 @@
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
 
-159 sealed RSI-like bundles found in the CAIN-42 tree.
+**161** sealed RSI-like bundles in the CAIN-42 tree; **49** standalone per-study repositories.
 
 A seal certifies re-verification at sealing time; it is not an external review.
 
-## Per-study repositories (this line)
+## Wave 1 — retention/capacity/prediction line
 
 - [RTR-1 — retention, not search, gates multi-generation RSI](https://github.com/cainstudio/cain-rtr1-retention) — `rtr1-retention-rsi-2026-12-04`
 - [RTR-2 — composition is not compression](https://github.com/cainstudio/cain-rtr2-distillation) — `rtr2-distillation-2026-12-04`
@@ -19,7 +19,7 @@ A seal certifies re-verification at sealing time; it is not an external review.
 - [NAME-EVIDENCE-2 — what backs the name, and what does not](https://github.com/cainstudio/cain-name-evidence-2) — `name-evidence-2-2026-12-04`
 - [ARC-LIVE-1 — BLOCKED_BILLING](https://github.com/cainstudio/cain-arc-live-1) — `arc-live-1-blocked-2026-12-04`
 
-## Pre-existing RSI studies published as repos
+## Wave 2 — earlier RSI studies
 
 - [KSR-24 — unbounded synthesis RSI](https://github.com/cainstudio/cain-ksr24-unbounded-synthesis) — `ksr24-unbounded-synthesis-rsi-2026-12-02`
 - [KSR-25 — latent-subgoal RSI](https://github.com/cainstudio/cain-ksr25-latent-subgoal) — `ksr25-latent-subgoal-rsi-2026-12-02`
@@ -37,7 +37,34 @@ A seal certifies re-verification at sealing time; it is not an external review.
 - [RSI-DIST2 — scaling study](https://github.com/cainstudio/cain-rsi-dist2-scaling) — `rsi-dist2-scaling-2026-12-04`
 - [RSI-REP2 — representation study](https://github.com/cainstudio/cain-rsi-rep2-representation) — `rsi-rep2-representation-2026-12-04`
 
-## Catalog
+## Wave 3 — KSR/E-series RSI studies
+
+- [KSR-2 — KEYSTONE supreme RSI](https://github.com/cainstudio/cain-ksr2-keystone-rsi) — `ksr2-keystone-supreme-rsi-evolution-2026-12-01`
+- [KSR-7 — supreme recursive ascent](https://github.com/cainstudio/cain-ksr7-recursive-ascent) — `ksr7-supreme-recursive-ascent-2026-12-01`
+- [KSR-8 — trinity AGI-RSI](https://github.com/cainstudio/cain-ksr8-trinity-rsi) — `ksr8-supreme-trinity-agi-rsi-2026-12-01`
+- [KSR-11 — structural RSI breakthrough](https://github.com/cainstudio/cain-ksr11-structural-rsi) — `ksr11-structural-rsi-breakthrough-2026-12-01`
+- [KSR-12 — recursive discovery compounding](https://github.com/cainstudio/cain-ksr12-recursive-compounding) — `ksr12-recursive-discovery-compounding-2026-12-01`
+- [KSR-13 — true bounded RSI](https://github.com/cainstudio/cain-ksr13-bounded-rsi) — `ksr13-true-bounded-rsi-2026-12-01`
+- [KSR-14 — scale-100 bounded RSI](https://github.com/cainstudio/cain-ksr14-scale100) — `ksr14-scale100-bounded-rsi-2026-12-02`
+- [KSR-15 — unified frontier RSI](https://github.com/cainstudio/cain-ksr15-unified-frontier) — `ksr15-unified-frontier-rsi-2026-12-02`
+- [KSR-16 — freeform AST RSI](https://github.com/cainstudio/cain-ksr16-freeform-ast) — `ksr16-freeform-ast-rsi-2026-12-02`
+- [KSR-17 — meta AST RSI](https://github.com/cainstudio/cain-ksr17-meta-ast) — `ksr17-meta-ast-rsi-2026-12-02`
+- [KSR-18 — external task bank](https://github.com/cainstudio/cain-ksr18-task-bank) — `ksr18-external-task-bank-2026-12-02`
+- [KSR-20 — governed RSI](https://github.com/cainstudio/cain-ksr20-governed-rsi) — `ksr20-governed-rsi-2026-12-02`
+- [KSR-21 — supreme meta-improver](https://github.com/cainstudio/cain-ksr21-meta-improver) — `ksr21-supreme-meta-improver-2026-12-02`
+- [KSR-22 — ultimate RSI evolution](https://github.com/cainstudio/cain-ksr22-ultimate-rsi) — `ksr22-ultimate-rsi-evolution-2026-12-02`
+- [KSR-23 — trinity-verified RSI](https://github.com/cainstudio/cain-ksr23-trinity-verified) — `ksr23-trinity-verified-rsi-2026-12-02`
+- [KSR-25X — bridge-disjoint audit](https://github.com/cainstudio/cain-ksr25x-bridge-audit) — `ksr25x-bridge-disjoint-audit-2026-12-02`
+- [KSR-26 — model-invented miners](https://github.com/cainstudio/cain-ksr26-model-miners) — `ksr26-model-invented-miners-2026-12-02`
+- [IOP-1 — inheritance organism](https://github.com/cainstudio/cain-iop-inheritance) — `iop-inheritance-organism-2026-11-29`
+- [ORG-2 — quantitative organism](https://github.com/cainstudio/cain-org2-quantitative) — `org2-quantitative-organism-2026-11-29`
+- [PRS-1 — pure RSI genesis](https://github.com/cainstudio/cain-prs-pure-rsi) — `prs-pure-rsi-genesis-2026-11-29`
+- [QMR — quorum memory RSI](https://github.com/cainstudio/cain-qmr-quorum-memory) — `quorum-memory-rsi-2026-11-27`
+- [RSD-1 — RSI decidability docket](https://github.com/cainstudio/cain-rsd-decidability) — `rsd-rsi-decidability-2026-11-30`
+- [E408R — shared-memory RSI](https://github.com/cainstudio/cain-e408r-shared-memory) — `e408r-shared-memory-rsi-2026-11-27`
+- [E416R — code RSI across hosts](https://github.com/cainstudio/cain-e416r-code-rsi) — `e416r-code-rsi-crosshost-2026-11-27`
+
+## All sealed RSI-like bundles
 
 | Bundle | Seal | Verdict | Link |
 |---|---|---|---|
@@ -152,6 +179,7 @@ A seal certifies re-verification at sealing time; it is not an external review.
 | `ror1-research-organism-2026-12-01` | OMEGA-000001536 | ALLOWED | [bundle](https://clawx.click/evidence/ror1-research-organism-2026-12-01/) |
 | `rsd-rsi-decidability-2026-11-30` | OMEGA-000000995 | ALLOWED | [bundle](https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/) |
 | `rsi-alphabet-expansion-2026-11-30` | OMEGA-000001315 | ALLOWED | [bundle](https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/) |
+| `rsi-artifact-gaps-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-artifact-gaps-2026-12-04/) |
 | `rsi-ascent-fifth-rung-2026-11-30` | OMEGA-000001313 | ALLOWED | [bundle](https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/) |
 | `rsi-cap1-capacity-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-cap1-capacity-2026-12-04/) |
 | `rsi-capx1-filled-memory-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-capx1-filled-memory-2026-12-04/) |
@@ -164,6 +192,7 @@ A seal certifies re-verification at sealing time; it is not an external review.
 | `rsi-dist1-distribution-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-dist1-distribution-2026-12-04/) |
 | `rsi-dist2-scaling-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-dist2-scaling-2026-12-04/) |
 | `rsi-evidence-audit-2026-12-01` | OMEGA-000001495 | ALLOWED | [bundle](https://clawx.click/evidence/rsi-evidence-audit-2026-12-01/) |
+| `rsi-evidence-failures-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-evidence-failures-2026-12-04/) |
 | `rsi-evidence-hub-2026-12-04` | - | - | [bundle](https://clawx.click/evidence/rsi-evidence-hub-2026-12-04/) |
 | `rsi-gen-phase2-2026-12-01` | OMEGA-000001348 | ALLOWED | [bundle](https://clawx.click/evidence/rsi-gen-phase2-2026-12-01/) |
 | `rsi-k3-exhaustive-2026-12-01` | OMEGA-000001343 | ALLOWED | [bundle](https://clawx.click/evidence/rsi-k3-exhaustive-2026-12-01/) |
